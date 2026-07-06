@@ -31,6 +31,7 @@
   }
 
   *{ box-sizing:border-box; margin:0; padding:0; }
+  html, body{ overflow-x:hidden; }
 
   html{ scroll-behavior:smooth; }
 
@@ -411,8 +412,12 @@
     gap:64px;
     align-items:center;
   }
+  .founder-split{
+    grid-template-columns:1fr 220px;
+  }
   @media (max-width:900px){
     .split{ grid-template-columns:1fr; gap:40px; }
+    .founder-split{ grid-template-columns:1fr; }
     .split.reverse .visual{ order:-1; }
   }
 
@@ -946,7 +951,7 @@
 
   <!-- TECHNICAL EXPERTISE. DECISIVE LEADERSHIP. -->
   <section class="section-light" id="approach">
-    <div class="wrap split" style="grid-template-columns: 1fr 220px; align-items:start;">
+    <div class="wrap split founder-split" style="align-items:start;">
       <div>
         <span class="eyebrow" style="color:var(--teal)">Technical Expertise. Decisive Leadership.</span>
         <h2 style="margin-bottom:0;">To thrive at the intersection of shifting global dynamics and rapid technological evolution&hellip;</h2>
